@@ -118,7 +118,7 @@ struct SettingsView: View {
                         Spacer()
                         Text(version).foregroundStyle(.secondary)
                     }
-                    if let url = URL(string: "https://github.com/MXFia19/KickUnblock") {
+                    if let url = URL(string: "https://github.com/TwitchUnblock/KickUnblock") {
                         Link(destination: url) {
                             SettingLabel(title: L("Source code"), symbol: "chevron.left.forwardslash.chevron.right", color: .gray)
                                 .foregroundColor(.primary)
