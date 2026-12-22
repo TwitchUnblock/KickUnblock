@@ -3,8 +3,8 @@
   "identifier": "com.mxfia19.KickUnblock.source",
   "subtitle": "Kick lives, VODs and clips",
   "description": "KickUnblock source: every build of the main branch.",
-  "iconURL": "https://raw.githubusercontent.com/MXFia19/KickUnblock/main/assets/icon.png",
-  "website": "https://github.com/MXFia19/KickUnblock",
+  "iconURL": "https://raw.githubusercontent.com/TwitchUnblock/KickUnblock/main/assets/icon.png",
+  "website": "https://github.com/TwitchUnblock/KickUnblock",
   "tintColor": "#2FD566",
   "featuredApps": [
     "com.mxfia19.KickUnblock"
@@ -16,7 +16,7 @@
       "developerName": "MXFia19",
       "subtitle": "Kick lives, VODs and clips",
       "localizedDescription": "Watch Kick lives with chat, multi-view, channel VODs and clips, search, categories, followed channels and go-live notifications.",
-      "iconURL": "https://raw.githubusercontent.com/MXFia19/KickUnblock/main/assets/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/TwitchUnblock/KickUnblock/main/assets/icon.png",
       "tintColor": "#2FD566",
       "category": "entertainment",
       "screenshots": [],
@@ -26,7 +26,7 @@
           "buildVersion": "5",
           "date": "2026-12-07",
           "localizedDescription": "- New video player with its own controls: ±10 s buttons and double tap to skip, progress bar, LIVE badge to catch up, quality, speed and subtitles menus, pinch to fill the screen, AirPlay and Picture in Picture\n- Fullscreen button that turns the iPhone to landscape, even with rotation lock on\n- The iOS player can still be chosen in Settings",
-          "downloadURL": "https://github.com/MXFia19/KickUnblock/releases/download/build-5/KickUnblock.ipa",
+          "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-5/KickUnblock.ipa",
           "size": 1622262
         },
         {
@@ -34,7 +34,7 @@
           "buildVersion": "4",
           "date": "2026-12-07",
           "localizedDescription": "- New app icon: a pixel-art K\n- Optional Kick account: sign in on kick.com inside the app (Settings → Kick account); the session stays in the iOS keychain\n- Follows are synced with your Kick account when signed in, and the channels followed on the iPhone can be moved to it\n- Write in the chat and reply to a message (long press) when signed in\n- Pinned message and polls in the chat; vote when signed in\n- Channel points and rewards in the chat when signed in\n- Drops: current campaigns, your progress and claiming rewards\n- Channel pages show if you are subscribed or banned, and open kick.com to subscribe or gift subs\n- Live titles translated by Kick into the app language (can be turned off in Settings)\n- Filter lives by one or more languages on Home, All lives and category pages\n- Sort all lives by viewers or as recommended by Kick\n- Browse shows how many channels and viewers are live, with Categories, Clips and Channels tabs\n- Top clips of Kick and clips of each category\n- Kick events, with their live channels\n- Top gifted subs leaderboard (this hour, today, this week, this month)\n- Channel schedule tab, plus channel links and top gifters in About\n- Option to turn on Kick's automatic subtitles in the app language\n- VODs play again (Kick moved their video links)\n- Real-time chat, with 7TV emotes, animated emotes, subs, gifts and hosts\n- Chat replay on VODs, in sync with the video\n- Watch a live from the start, then go back to live\n- Chat filters: hide users, words, bot commands and repeated messages\n- Landscape chat beside the video, over it or hidden\n- New design with 7 accent colors and a pure black background option\n- New Home with featured lives, top categories and the VOD to continue\n- New Library tab: continue watching, saved clips, recently watched\n- Save clips, recent searches, verified badges and a channel strip under the player\n- Tapping a go-live notification opens the live\n- Picture in Picture when leaving the app (can be turned off in Settings)\n- Subtitles on VODs when Kick provides them",
-          "downloadURL": "https://github.com/MXFia19/KickUnblock/releases/download/build-4/KickUnblock.ipa",
+          "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-4/KickUnblock.ipa",
           "size": 1538160
         },
         {
@@ -42,7 +42,7 @@
           "buildVersion": "3",
           "date": "2026-12-07",
           "localizedDescription": "- New app icon: a pixel-art K\n- Optional Kick account: sign in on kick.com inside the app (Settings → Kick account); the session stays in the iOS keychain\n- Follows are synced with your Kick account when signed in, and the channels followed on the iPhone can be moved to it\n- Write in the chat and reply to a message (long press) when signed in\n- Pinned message and polls in the chat; vote when signed in\n- Channel points and rewards in the chat when signed in\n- Drops: current campaigns, your progress and claiming rewards\n- Channel pages show if you are subscribed or banned, and open kick.com to subscribe or gift subs\n- Live titles translated by Kick into the app language (can be turned off in Settings)\n- Filter lives by one or more languages on Home, All lives and category pages\n- Sort all lives by viewers or as recommended by Kick\n- Browse shows how many channels and viewers are live, with Categories, Clips and Channels tabs\n- Top clips of Kick and clips of each category\n- Kick events, with their live channels\n- Top gifted subs leaderboard (this hour, today, this week, this month)\n- Channel schedule tab, plus channel links and top gifters in About\n- Option to turn on Kick's automatic subtitles in the app language\n- VODs play again (Kick moved their video links)\n- Real-time chat, with 7TV emotes, animated emotes, subs, gifts and hosts\n- Chat replay on VODs, in sync with the video\n- Watch a live from the start, then go back to live\n- Chat filters: hide users, words, bot commands and repeated messages\n- Landscape chat beside the video, over it or hidden\n- New design with 7 accent colors and a pure black background option\n- New Home with featured lives, top categories and the VOD to continue\n- New Library tab: continue watching, saved clips, recently watched\n- Save clips, recent searches, verified badges and a channel strip under the player\n- Tapping a go-live notification opens the live\n- Picture in Picture when leaving the app (can be turned off in Settings)\n- Subtitles on VODs when Kick provides them",
-          "downloadURL": "https://github.com/MXFia19/KickUnblock/releases/download/build-3/KickUnblock.ipa",
+          "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-3/KickUnblock.ipa",
           "size": 1534930
         },
         {
@@ -50,7 +50,7 @@
           "buildVersion": "2",
           "date": "2026-10-27",
           "localizedDescription": "- English is now the main language, with French when the iPhone is in French (or chosen in Settings)\n- Multi-view: watch up to 4 lives side by side, tap one to hear it\n- Landscape player with the chat on the side\n- Picture in Picture keeps playing when you leave the player\n- Live viewers and title refreshed every minute, live duration, and a notice when the stream ends\n- Sleep timer and maximum video quality\n- VODs resume where you stopped, with their progress on the channel page\n- Chat badges, replies, optional timestamps, text size, a \"Latest messages\" button, and a button to hide the chat\n- Home shows your followed channels that are live and the channels you watched recently; language and 18+ filters\n- Channel page: banner, About tab (bio, socials, recent categories) and clip sorting\n- Search also finds categories; the category list can be filtered\n- Long-press a live to follow it, add it to multi-view, share it or open it on kick.com\n- Notifications when a followed channel goes live (checked in the background when iOS allows it)\n- New Settings tab",
-          "downloadURL": "https://github.com/MXFia19/KickUnblock/releases/download/build-2/KickUnblock.ipa",
+          "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-2/KickUnblock.ipa",
           "size": 371078
         },
         {
@@ -58,7 +58,7 @@
           "buildVersion": "1",
           "date": "2026-10-27",
           "localizedDescription": "Build automatique.",
-          "downloadURL": "https://github.com/MXFia19/KickUnblock/releases/download/build-1/KickUnblock.ipa",
+          "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-1/KickUnblock.ipa",
           "size": 236157
         }
       ],
@@ -68,7 +68,7 @@
       },
       "version": "0.1.5",
       "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/MXFia19/KickUnblock/releases/download/build-5/KickUnblock.ipa",
+      "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-5/KickUnblock.ipa",
       "size": 1622262
     }
   ],

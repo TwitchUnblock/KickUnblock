@@ -8,7 +8,7 @@ is in French (or chosen in Settings).
 
 ## Install
 
-Add the source `https://raw.githubusercontent.com/MXFia19/KickUnblock/main/apps.json`
+Add the source `https://raw.githubusercontent.com/TwitchUnblock/KickUnblock/main/apps.json`
 in AltStore, SideStore or Feather, or download `KickUnblock.ipa` from the latest
 release. Every push to `main` that changes the app publishes a new build there.
 
