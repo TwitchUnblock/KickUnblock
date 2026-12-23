@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "7",
+          "date": "2026-12-23",
+          "localizedDescription": "- Built with the iOS 27.1 SDK.",
+          "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-7/KickUnblock.ipa",
+          "size": 1607226
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "5",
           "date": "2026-12-07",
@@ -66,10 +74,10 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.5",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-5/KickUnblock.ipa",
-      "size": 1622262
+      "version": "0.1.7",
+      "versionDate": "2026-12-23",
+      "downloadURL": "https://github.com/TwitchUnblock/KickUnblock/releases/download/build-7/KickUnblock.ipa",
+      "size": 1607226
     }
   ],
   "news": []
